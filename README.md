@@ -1,76 +1,82 @@
-# BODA — بوظة · Site vitrine (Essaouira)
+# BODA — بوظة · Site officiel
 
-Site vitrine trilingue (FR / EN / AR) pour **BODA**, marchand de glaces soft
-serve, toppings, créations sur mesure et bubble tea à Essaouira.
-Next.js (App Router) · React 19 · Tailwind CSS v4 · TypeScript.
+Site vitrine trilingue (français · anglais · arabe) de **BODA**, marchand de
+glaces soft serve, toppings, créations sur mesure et bubble tea à Essaouira.
+
+Le site reprend l'identité de la marque : palette turquoise / rose / mangue /
+lavande / crème sur fond navy, typographies Bricolage Grotesque, Cairo (arabe)
+et Plus Jakarta Sans, esthétique « sticker » avec ombres franches et animations
+douces.
 
 ## Pages
 
-| Route             | Contenu                                                        |
-| ----------------- | -------------------------------------------------------------- |
-| `/`               | Accueil : hero, découverte produits, atelier, réseaux sociaux   |
-| `/menu`           | La carte : glaces, toppings, sauces, bubble tea                 |
-| `/ta-creation`    | Atelier « 1 glace + 2 toppings + 1 sauce » avec panier persistant |
-| `/notre-univers`  | Concept, coulisses, identité et esprit Essaouira                |
-| `/nous-trouver`  | Adresse, horaires, carte stylisée, itinéraire, FAQ              |
+| Route            | Contenu                                                             |
+| ---------------- | -------------------------------------------------------------------- |
+| `/`              | Accueil : hero éditorial, découverte des trois univers, atelier, réseaux |
+| `/menu`          | La carte : glaces soft serve, toppings, sauces, bubble tea           |
+| `/ta-creation`   | Atelier « 1 glace + 2 toppings + 1 sauce », avec panier mémorisé     |
+| `/notre-univers` | Concept, coulisses, identité et esprit Essaouira                    |
+| `/nous-trouver`  | Adresse, horaires, carte stylisée, itinéraire, FAQ                   |
 
-## Développement local
+## Fonctionnalités
+
+- **Trilinguisme complet** (FR / EN / AR) avec bascule instantanée dans
+  l'en-tête, mémorisée d'une visite à l'autre, et gestion de la direction RTL.
+- **Atelier « Ta Création »** interactif : sélection 1 base + 2 toppings +
+  1 sauce, résumé en direct, ticket « Commander au comptoir » et
+  réinitialisation. La composition est conservée sur l'appareil du visiteur.
+- **Accessibilité** : lien d'évitement vers le contenu, focus clavier visible,
+  libellés ARIA sur tous les contrôles, contrastes vérifiés sur fonds clairs
+  et navy, animations coupées via `prefers-reduced-motion`.
+- **Performance** : images servies via Next Image (AVIF/WebP) avec
+  squelette de chargement, repli visuel en cas d'image manquante, pages
+  entièrement prérendues en statique.
+- **SEO** : métadonnées par page, canonicals, sitemap.xml, robots.txt,
+  favicon et données structurées LocalBusiness (adresse, horaires, Instagram).
+
+## Stack technique
+
+- Next.js (App Router) · React · TypeScript
+- Tailwind CSS v4 (thème et utilitaires typographiques dans `app/globals.css`)
+- Motion (animations du menu mobile)
+- Lucide (icônes)
+
+## Structure du projet
+
+```
+app/                  Pages et layouts des cinq routes, styles globaux
+components/           Composants partagés (Badge, PageHero, SectionHeader,
+                      en-tête, pied de page, images, preuve sociale…)
+components/creation/  Atelier : état partagé, aperçu, étapes, résumé, ticket
+lib/boda-data.ts      Produits, toppings, sauces, bubble teas, adresse/horaires
+lib/copy.ts           Tous les textes et traductions (FR / EN / AR)
+lib/social.ts         Avis clients (affichés dès qu'ils sont renseignés)
+public/images/        Visuels du site
+```
+
+## Démarrer le projet
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
+npm run dev        # développement sur http://localhost:3000
+npm run build      # build de production (avec vérification TypeScript)
+npm run start      # sert le build de production
+npm run lint       # vérification ESLint
 ```
 
-Scripts : `dev`, `build` (build de production avec vérification TypeScript),
-`start` (serve le build), `lint` (ESLint via `next lint`).
+Aucune configuration n'est requise pour lancer ou modifier le site.
 
-Aucune clé n'est nécessaire pour développer : les variables ci-dessous sont
-optionnelles.
+## Mettre à jour le contenu
 
-## Variables d'environnement
+| Quoi                            | Où                                                        |
+| ------------------------------- | --------------------------------------------------------- |
+| Textes et traductions           | `lib/copy.ts` (blocs FR / EN / AR par page)               |
+| Produits, toppings, sauces      | `lib/boda-data.ts`                                        |
+| Adresse, horaires, Instagram    | `lib/boda-data.ts` (`BODA_LOCATION`) — penser aussi au JSON-LD dans `app/layout.tsx` |
+| Avis clients                    | `lib/social.ts` (`REVIEWS`) — uniquement des avis réels et autorisés |
+| Visuels                         | `public/images/` (noms référencés dans `lib/boda-data.ts`) |
+| Couleurs, tailles, animations   | `app/globals.css` (variables du thème)                    |
 
-Voir [.env.example](.env.example) :
+---
 
-- `NEXT_PUBLIC_SITE_URL` — URL canonique publique (metadataBase, sitemap,
-  robots, canonicals). À définir en production.
-- `NEXT_PUBLIC_GA_ID` — ID GA4 optionnel. Sans cette variable, aucune balise
-  tierce n'est chargée ; les événements de `lib/analytics.ts` restent locaux.
-
-## Déploiement sur Vercel
-
-1. Pousser ce dossier dans un dépôt Git (GitHub / GitLab / Bitbucket) — le
-   dossier `design/` contient les maquettes sources et peut être exclu du
-   dépôt si souhaité.
-2. Sur <https://vercel.com/new>, importer le dépôt. Vercel détecte Next.js :
-   - Build Command : `npm run build` (défaut)
-   - Output Directory : `.next` (défaut)
-   - Install Command : `npm install` (défaut)
-3. Environment Variables (Production + Preview) :
-   - `NEXT_PUBLIC_SITE_URL` = `https://<ton-domaine>` (domaine final ou URL
-     Vercel).
-   - `NEXT_PUBLIC_GA_ID` = ID GA4, uniquement si les statistiques sont voulues.
-4. Déployer, puis attacher le domaine personnalisé dans
-   Settings > Domains si besoin.
-
-Le build est 100 % statique (5 routes prérendues), sans base de données ni
-API externe : il fonctionne sur le plan gratuit Vercel.
-
-## Mettre à jour le contenu métier
-
-| Quoi                          | Où                                                        |
-| ----------------------------- | --------------------------------------------------------- |
-| Textes et traductions         | `lib/copy.ts` (FR / EN / AR par page)                     |
-| Produits, toppings, sauces    | `lib/boda-data.ts`                                        |
-| Adresse, horaires, Instagram  | `lib/boda-data.ts` (`BODA_LOCATION`) — pensez aussi au JSON-LD dans `app/layout.tsx` |
-| Avis clients (social proof)   | `lib/social.ts` (`REVIEWS`) — uniquement des avis réels et autorisés |
-| Images                        | `public/images/` (noms référencés dans `lib/boda-data.ts`) |
-| Schéma SEO LocalBusiness      | `structuredData` dans `app/layout.tsx`                    |
-| Plan du site / robots         | `lib/site.ts` (`SITE_ROUTES`), `app/sitemap.ts`, `app/robots.ts` |
-
-## Notes d'accessibilité et qualité
-
-- Lien d'évitement « Aller au contenu », focus clavier visible, libellés ARIA
-  complets, contrastes du thème vérifiés sur fonds clairs et navy.
-- Animations désactivées via `prefers-reduced-motion` (marquee, tilt, lift).
-- Images servis via `next/image` (AVIF/WebP) avec squelette de chargement et
-  repli visuel en cas d'erreur.
+© BODA Essaouira — Glaces & Bubble Tea · 29 Avenue de l'Istiqlal, Essaouira.
