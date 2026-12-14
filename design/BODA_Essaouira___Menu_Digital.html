@@ -1,0 +1,480 @@
+<!DOCTYPE html><html lang="fr" dir="ltr" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BODA — بوظة | Le Menu Digital</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ff20f5b736b19f0b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'turquoise': '#43C6DB',
+        'on-turquoise': '#051C35',
+        'turquoise-soft': '#D3F7FF',
+        'on-turquoise-soft': '#00363E',
+        'pink': '#E9BFE0',
+        'on-pink': '#2C122A',
+        'pink-soft': '#FFEBF8',
+        'on-pink-soft': '#432640',
+        'lavender': '#ABA3DB',
+        'on-lavender': '#1B1443',
+        'lavender-soft': '#F4EEFF',
+        'on-lavender-soft': '#302A59',
+        'mango': '#F5CE75',
+        'on-mango': '#251A00',
+        'mango-soft': '#FFEFD2',
+        'on-mango-soft': '#3F2E00',
+        'cream': '#FCF7ED',
+        'navy': '#162B44',
+        'light-primary': '#162B44',
+        'light-on-primary': '#FCF7ED',
+        'light-primary-container': '#43C6DB',
+        'light-on-primary-container': '#051C35',
+        'light-secondary': '#43C6DB',
+        'light-on-secondary': '#051C35',
+        'light-secondary-container': '#E9BFE0',
+        'light-on-secondary-container': '#2C122A',
+        'light-tertiary': '#F5CE75',
+        'light-on-tertiary': '#251A00',
+        'light-tertiary-container': '#ABA3DB',
+        'light-on-tertiary-container': '#1B1443',
+        'light-surface': '#FCF7ED',
+        'light-surface-container-low': '#F5F0E6',
+        'light-surface-container': '#EFE8DA',
+        'light-surface-container-high': '#E7E2D8',
+        'light-on-surface': '#162B44',
+        'light-on-surface-variant': '#344862',
+        'light-outline': '#162B44',
+        'light-outline-variant': '#CAC6BD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '28px',
+        'xl': '40px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '96px',
+        'page-margin': '60px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'arabic': ['"Cairo"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['88px', { lineHeight: '84px', letterSpacing: '-2.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '-1.8px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '32px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'arabic-display': ['40px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '800' }],
+        'arabic-display-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '800' }],
+        'arabic-accent': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'sticker-tap': '120ms',
+        'panel-reveal': '280ms',
+        'marquee-glide': '24000ms',
+      },
+      transitionDelay: {
+        'sticker-tap': '0ms',
+        'panel-reveal': '0ms',
+        'marquee-glide': '0ms',
+      },
+      transitionTimingFunction: {
+        'sticker-tap': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'panel-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+        'marquee-glide': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&amp;family=Cairo:wght@700;800&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .sticker-shadow { box-shadow: 4px 4px 0px #162B44; }
+    .sticker-shadow-lg { box-shadow: 6px 6px 0px #162B44; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-turquoise selection:text-on-turquoise">
+
+  <div class="min-h-screen w-full overflow-x-hidden">
+
+    <!-- NAVIGATION (Shell Parity) -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b-2 border-navy">
+      <div class="max-w-[1320px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../boda-home/BodaHomeDesktop.html" class="inline-flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turquoise rounded-full pr-2">
+          <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-turquoise border-2 border-navy sticker-shadow transition-transform duration-sticker-tap group-hover:-rotate-6">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2C12 5 8.5 5.5 8.5 8.5C8.5 10.5 10.5 11.5 12 11.5C14 11.5 16 12.5 16 14.8C16 17.5 13 18.5 12 21.5C10.5 19.5 6.5 18 6.5 14.5C6.5 12.8 7.5 11.5 8.5 10.8" stroke="#162B44" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="15.5" cy="7.5" r="1.5" fill="#162B44"></circle>
+            </svg>
+          </span>
+          <span class="flex items-baseline gap-2">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy tracking-tight">BODA</span>
+            <span data-design-text-token="arabic-accent" dir="rtl" class="font-arabic text-arabic-accent text-navy">بوظة</span>
+          </span>
+        </a>
+
+        <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../boda-home/BodaHomeDesktop.html" class="font-body text-label-lg text-navy hover:text-on-turquoise-soft transition-colors">Accueil</a>
+          <a href="#soft-serve" aria-current="page" class="font-body text-label-lg text-navy underline decoration-2 underline-offset-8 decoration-turquoise">Menu</a>
+          <a href="../boda-creation/BodaCreationDesktop.html" class="font-body text-label-lg text-navy hover:text-on-turquoise-soft transition-colors">Ta Création</a>
+          <a href="../boda-univers/BodaUniversDesktop.html" class="font-body text-label-lg text-navy hover:text-on-turquoise-soft transition-colors">Notre Univers</a>
+          <a href="../boda-visite/BodaVisiteDesktop.html" class="font-body text-label-lg text-navy hover:text-on-turquoise-soft transition-colors">Nous Trouver</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <div role="group" aria-label="Sélecteur de langue" class="inline-flex items-center rounded-full bg-light-surface-container-low border-2 border-navy p-1 gap-1">
+            <button type="button" aria-pressed="true" class="rounded-full px-3 py-1 font-body text-label-sm bg-navy text-cream">FR</button>
+            <button type="button" aria-pressed="false" class="rounded-full px-3 py-1 font-body text-label-sm text-navy hover:bg-turquoise-soft">EN</button>
+            <button type="button" aria-pressed="false" class="rounded-full px-3 py-1 font-arabic text-label-sm text-navy hover:bg-turquoise-soft">AR</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- EDITORIAL MENU HERO -->
+      <section class="bg-light-surface pt-gutter-2xl pb-gutter-xl border-b-2 border-navy">
+        <div class="max-w-[1320px] mx-auto px-page-margin">
+          <div class="grid grid-cols-12 gap-gutter-xl items-end">
+            <div class="col-span-12 lg:col-span-8 flex flex-col gap-4">
+              <div class="flex items-center gap-3">
+                <span class="rounded-full bg-mango text-on-mango border-2 border-navy px-4 py-1 font-body text-label-md">La Carte BODA</span>
+                <span dir="rtl" class="font-arabic text-arabic-accent text-navy">BODA و صافي</span>
+              </div>
+              <h1 data-design-text-token="display-xl" class="font-headline text-display-xl text-navy text-balance">
+                Tout le bonheur à la carte.
+              </h1>
+            </div>
+            <div class="col-span-12 lg:col-span-4 flex flex-col gap-4 pb-2">
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Soft serve turbiné à la minute, quatre familles de toppings, sauces maison et bubble tea préparés chaque jour à Essaouira.
+              </p>
+              <a href="../boda-creation/BodaCreationDesktop.html" class="inline-flex items-center justify-center gap-2 self-start rounded-full bg-turquoise text-on-turquoise border-2 border-navy px-6 py-3 sticker-shadow font-body text-label-lg hover:-translate-y-0.5 transition-transform">
+                <span>Composer Ta Création</span>
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Sticky / Mobile-Friendly Category Navigation -->
+          <nav aria-label="Catégories du menu" class="mt-gutter-xl flex items-center gap-3 overflow-x-auto pb-2">
+            <a href="#soft-serve" class="menu-cat-link shrink-0 inline-flex items-center gap-2 rounded-full bg-navy text-cream border-2 border-navy px-5 py-2.5 font-body text-label-md">
+              <span>01 · Glaces Soft Serve</span>
+            </a>
+            <a href="#toppings" class="menu-cat-link shrink-0 inline-flex items-center gap-2 rounded-full bg-cream text-navy border-2 border-navy px-5 py-2.5 font-body text-label-md hover:bg-lavender-soft">
+              <span>02 · Toppings</span>
+            </a>
+            <a href="#sauces" class="menu-cat-link shrink-0 inline-flex items-center gap-2 rounded-full bg-cream text-navy border-2 border-navy px-5 py-2.5 font-body text-label-md hover:bg-pink-soft">
+              <span>03 · Sauces</span>
+            </a>
+            <a href="#bubble-tea" class="menu-cat-link shrink-0 inline-flex items-center gap-2 rounded-full bg-cream text-navy border-2 border-navy px-5 py-2.5 font-body text-label-md hover:bg-mango-soft">
+              <span>04 · Bubble Tea</span>
+            </a>
+          </nav>
+        </div>
+      </section>
+
+      <!-- 01. GLACES SOFT SERVE -->
+      <section id="soft-serve" class="py-section bg-turquoise-soft border-b-2 border-navy">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-3">
+              <span class="rounded-full bg-turquoise text-on-turquoise border-2 border-navy px-4 py-1 font-body text-label-md">01 · GLACÉ</span>
+              <span dir="rtl" class="font-arabic text-arabic-accent text-navy">بوظة</span>
+            </div>
+            <h2 data-design-text-token="display-lg" class="font-headline text-display-lg text-navy">Glaces Soft Serve</h2>
+            <p class="font-body text-body-lg text-on-turquoise-soft max-w-lg">
+              Trois bases onctueuses servies en pot kraft signature, prêtes à accueillir vos toppings et sauces.
+            </p>
+
+            <!-- Editorial List (No repetitive card grid) -->
+            <div class="divide-y-2 divide-navy border-y-2 border-navy">
+              <div class="py-5 flex items-baseline justify-between gap-4">
+                <div>
+                  <h3 class="font-headline text-headline-md text-navy">Fleur de lait</h3>
+                  <p class="font-body text-body-md text-on-turquoise-soft mt-1">Douceur lactée pure, texture aérienne et fraîcheur légère.</p>
+                </div>
+                <span class="shrink-0 rounded-full bg-cream border-2 border-navy px-3.5 py-1 font-body text-label-sm text-navy">Classique</span>
+              </div>
+              <div class="py-5 flex items-baseline justify-between gap-4">
+                <div>
+                  <h3 class="font-headline text-headline-md text-navy">Chocolat</h3>
+                  <p class="font-body text-body-md text-on-turquoise-soft mt-1">Cacao riche et velouté pour les amateurs d&#39;intensité.</p>
+                </div>
+                <span class="shrink-0 rounded-full bg-cream border-2 border-navy px-3.5 py-1 font-body text-label-sm text-navy">Intense</span>
+              </div>
+              <div class="py-5 flex items-baseline justify-between gap-4">
+                <div>
+                  <h3 class="font-headline text-headline-md text-navy">50 / 50</h3>
+                  <p class="font-body text-body-md text-on-turquoise-soft mt-1">Le tourbillon bicolore signature : fleur de lait &amp; chocolat.</p>
+                </div>
+                <span class="shrink-0 rounded-full bg-mango text-on-mango border-2 border-navy px-3.5 py-1 font-body text-label-sm">Signature</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-span-12 lg:col-span-6 relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-UQTC9rfIowqNVZW2WqlkYuyx7jOHbFp56nWW4NDNd6jZ_Z54NNJSp-xvLjGtpyhPnkJKCYDoD458g6zS2l3d7NKGtK_sB7EQJ9p1wrky83AX2glfHg82EttxeN0bSVxKeR5pOMrloI6293JgjK4S3hPwLLRHTPjpcgO0kVZIRlypFqO4kCjJnnq24kb7f5aE9l2wRNL9Lil-Ua8LJwRe8gqN0cZen9L3Q_mfvryblL8ayk0OwyVxnPg3toQ" alt="Deux pots de glace soft serve BODA Fleur de lait et Chocolat" class="w-full h-[500px] object-cover rounded-lg border-2 border-navy sticker-shadow-lg" data-stitch-original-src="4900907d32135fd7===../../images/menu_soft_serve_duo.jpg">
+            <div class="absolute -bottom-5 -left-5 rounded-full bg-mango text-on-mango border-2 border-navy px-6 py-3 sticker-shadow">
+              <span class="font-body text-label-lg">1× Glace + 2× Toppings + 1× Sauce</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. TOPPINGS -->
+      <section id="toppings" class="py-section bg-light-surface border-b-2 border-navy">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-12 gap-gutter-lg items-end">
+            <div class="col-span-12 lg:col-span-7 flex flex-col gap-3">
+              <div class="flex items-center gap-3">
+                <span class="rounded-full bg-lavender text-on-lavender border-2 border-navy px-4 py-1 font-body text-label-md">02 · TOPPINGS</span>
+                <span dir="rtl" class="font-arabic text-arabic-accent text-navy">إضافات</span>
+              </div>
+              <h2 data-design-text-token="display-lg" class="font-headline text-display-lg text-navy">Quatre univers à croquer.</h2>
+            </div>
+            <div class="col-span-12 lg:col-span-5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAt970CfAcMNyB2itW8IscHRTxj7Jot-OCHrGoSXqjyF5sItv_-ozBXoeSQCZBZmuFyypvuUtCW-aabnO4RPtgPJfm-EEA9IhRb73JqhMNjzU0_IEzNBe3CR2oEPMjxGlXwJ_olEUHw7pdtuznla8JukiCeVKsGPo27v-Mjof4ffho_tpRoE0cjoG8VDmAGo2a7C6LrB8_qSBXe6Il60n7HtKCL16loSTGDs5dExxZoWl0ptmcyuyACgtIR" alt="Bar à toppings BODA : fruits frais, perles croustillantes, biscuits et noix" class="w-full h-44 object-cover rounded-md border-2 border-navy sticker-shadow" data-stitch-original-src="5d493dc507658778===../../images/menu_toppings_bar.jpg">
+            </div>
+          </div>
+
+          <!-- 4 Editorial Columns separated by crisp vertical hairlines -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-2 border-navy rounded-lg overflow-hidden bg-cream">
+            <div class="p-6 border-b-2 md:border-b-2 lg:border-b-0 md:border-r-2 border-navy bg-mango-soft/60 flex flex-col gap-4">
+              <span class="self-start rounded-full bg-mango text-on-mango border-2 border-navy px-3.5 py-1 font-body text-label-sm">FRUIT</span>
+              <h3 class="font-headline text-headline-md text-navy">Fruité &amp; Frais</h3>
+              <ul class="flex flex-col gap-2.5 font-body text-body-md text-navy">
+                <li>• Mangue fraîche</li>
+                <li>• Fraises de saison</li>
+                <li>• Rondelles de banane</li>
+                <li>• Ananas doré</li>
+              </ul>
+            </div>
+            <div class="p-6 border-b-2 lg:border-b-0 lg:border-r-2 border-navy bg-turquoise-soft/60 flex flex-col gap-4">
+              <span class="self-start rounded-full bg-turquoise text-on-turquoise border-2 border-navy px-3.5 py-1 font-body text-label-sm">CRISPY</span>
+              <h3 class="font-headline text-headline-md text-navy">Croquant</h3>
+              <ul class="flex flex-col gap-2.5 font-body text-body-md text-navy">
+                <li>• Perles croustillantes</li>
+                <li>• Éclats de biscuit</li>
+                <li>• Feuilletine dorée</li>
+                <li>• Cornflakes caramélisés</li>
+              </ul>
+            </div>
+            <div class="p-6 border-b-2 md:border-b-0 md:border-r-2 border-navy bg-pink-soft/60 flex flex-col gap-4">
+              <span class="self-start rounded-full bg-pink text-on-pink border-2 border-navy px-3.5 py-1 font-body text-label-sm">SWEET</span>
+              <h3 class="font-headline text-headline-md text-navy">Gourmand</h3>
+              <ul class="flex flex-col gap-2.5 font-body text-body-md text-navy">
+                <li>• Vermicelles colorés</li>
+                <li>• Copeaux de coco</li>
+                <li>• Mini guimauves</li>
+                <li>• Pépites de chocolat</li>
+              </ul>
+            </div>
+            <div class="p-6 bg-lavender-soft/70 flex flex-col gap-4">
+              <span class="self-start rounded-full bg-lavender text-on-lavender border-2 border-navy px-3.5 py-1 font-body text-label-sm">SALTY</span>
+              <h3 class="font-headline text-headline-md text-navy">Doux-Salé</h3>
+              <ul class="flex flex-col gap-2.5 font-body text-body-md text-navy">
+                <li>• Cacahuètes grillées</li>
+                <li>• Bretzel croquant</li>
+                <li>• Amandes torréfiées</li>
+                <li>• Noix de cajou</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. SAUCES -->
+      <section id="sauces" class="py-section bg-pink-soft border-b-2 border-navy">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-12 lg:col-span-5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbTxshRfxqbKT0J5WhDhTlenuE8blk1CMTpjJIi7dImlHF5V9VjdnuRb-xY3Ju2uXNYPVK18F8TA_knW_Z1JSwoeK-8QwLLM9xDiWwrHRE96fWjQzw4R2GLeH4Vj2en3mNEAyqhV4AwvH48x8Ol2pRSt8nhQBa3ImVP2woQ4cgTVM1psf7eP9HbikwFcHfVgWGk3D_ogB6SwMc_FlYsU4jEQF1qzRk3EkPyAKQuV6T9aSyv6x9izj_Y3g25MuM" alt="Nappage pistache crispy et caramel beurre salé sur glace BODA" class="w-full h-[420px] object-cover rounded-lg border-2 border-navy sticker-shadow-lg" data-stitch-original-src="e63b986c031ebb8f===../../images/creation_pistache_cup.jpg">
+          </div>
+          <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-3">
+              <span class="rounded-full bg-pink text-on-pink border-2 border-navy px-4 py-1 font-body text-label-md">03 · SAUCES</span>
+              <span dir="rtl" class="font-arabic text-arabic-accent text-navy">صلصة</span>
+            </div>
+            <h2 data-design-text-token="display-lg" class="font-headline text-display-lg text-navy">La touche finale.</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="border-t-2 border-navy pt-4">
+                <h3 class="font-headline text-headline-sm text-navy">Caramel beurre salé</h3>
+                <p class="font-body text-body-md text-on-pink-soft mt-1">Nappage onctueux à la pointe de sel, star du comptoir.</p>
+              </div>
+              <div class="border-t-2 border-navy pt-4">
+                <h3 class="font-headline text-headline-sm text-navy">Pistache crispy</h3>
+                <p class="font-body text-body-md text-on-pink-soft mt-1">Crème de pistache gourmande avec éclats croustillants.</p>
+              </div>
+              <div class="border-t-2 border-navy pt-4">
+                <h3 class="font-headline text-headline-sm text-navy">Chocolat noir</h3>
+                <p class="font-body text-body-md text-on-pink-soft mt-1">Coulis fondant et intense pour les puristes.</p>
+              </div>
+              <div class="border-t-2 border-navy pt-4">
+                <h3 class="font-headline text-headline-sm text-navy">Coulis fruits rouges</h3>
+                <p class="font-body text-body-md text-on-pink-soft mt-1">Fraise et framboise acidulées pour équilibrer la douceur.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. BUBBLE TEA -->
+      <section id="bubble-tea" class="py-section bg-navy text-cream">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-2xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-3">
+                <span class="rounded-full bg-turquoise text-on-turquoise border-2 border-cream px-4 py-1 font-body text-label-md">04 · BUBBLE TEA</span>
+                <span dir="rtl" class="font-arabic text-arabic-accent text-turquoise">بصحتك!</span>
+              </div>
+              <h2 data-design-text-token="display-lg" class="font-headline text-display-lg text-cream">Des bulles &amp; du soleil.</h2>
+            </div>
+            <p class="font-body text-body-lg text-turquoise-soft max-w-md">
+              Préparés frais à la commande avec nos stickers cultes d&#39;Essaouira.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <article class="flex flex-col gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGiolkdDwhJGATMfdVnVXW1mUzhMKCfs-BcRdlHIqNzJKItrZ5V1HfRgm4CPX-a_LRhsatPCEiYIXrCzomQnhtFxOknXh6ogmPQKNhYdRE40w65T8bI-H3ojnQA9ha77mL2b9UNMO9r4qusgMkBWTy8Mx3iUAEoh2PBjU6mOfIJRYK-q_OdNfg3urlq2McnRx_Cc17KsIutU3rFRU7ldfgjy7Iaf5EFt0KHSDdL7c-gBoYxENfEqVBRx0" alt="Brown Sugar Boba" class="w-full h-80 object-cover rounded-t-full border-2 border-turquoise" data-stitch-original-src="51103bc9c658ce5d===../../uploads/unnamed-12-028a0c.jpg">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-headline text-headline-sm text-cream">Brown Sugar Boba</h3>
+                <span dir="rtl" class="font-arabic text-body-md text-turquoise">بصحتك!</span>
+              </div>
+              <p class="font-body text-body-sm text-cream/80">Lait frais, sirop de sucre brun et perles de tapioca.</p>
+            </article>
+
+            <article class="flex flex-col gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnYe5f5DFnNChl8HMQJ0sWD-8fhsl5kMdGa92W1nIkH85tRaS7Soo1PG6zY1kpHJBNRDsQ_l_6dP-3N5lm7_EHiDy0byF2mkraABnMN5pGj9AXret4xTikJ2u5UMzAIbhLHEnkdVGi9f196KebOwmvgMhvWLxmVrEIQX4u0eGo1BhdlLh-aiiszNjr6Ag84f89LE3h53VnbFXRUzeSofplgylkaa7GLhuB-uTQoO-fqij-jxihW0PDKbA" alt="Hibiscus &amp; Baies" class="w-full h-80 object-cover rounded-b-full border-2 border-pink" data-stitch-original-src="90a41e0cd4dad655===../../uploads/unnamed-14-4cc6d2.jpg">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-headline text-headline-sm text-cream">Hibiscus &amp; Baies</h3>
+                <span dir="rtl" class="font-arabic text-body-md text-pink">هادشي بنين</span>
+              </div>
+              <p class="font-body text-body-sm text-cream/80">Infusion rubis glacée aux fruits rouges et perles.</p>
+            </article>
+
+            <article class="flex flex-col gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA42WPxciX2erMX6i-ch2tufcxfocZyooyQH4SrSnv13GCmF9W7XHneVSCAVDIvPKSybuncLDje7-KuXc4a5w_TsOiqGUPFcjThn26ODNXuhdQFC_dCyE3oQxL5JJSG4TFd8JXCxO97PEZTbDSt_8qhLBfB6nlY9-ep8LOdQg36Z2XbhPlMhmOrEmRrdWFFU7Enmzee36wTvbUEEdZowysvmvtIAIMBdQbwVZe_otuEd7NmOgMGXABmfqU" alt="Agrumes &amp; Thé Vert" class="w-full h-80 object-cover rounded-t-full border-2 border-mango" data-stitch-original-src="4d3ac4c395e073bb===../../uploads/unnamed-16-9bce90.jpg">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-headline text-headline-sm text-cream">Agrumes &amp; Thé Vert</h3>
+                <span dir="rtl" class="font-arabic text-body-md text-mango">بوظة</span>
+              </div>
+              <p class="font-body text-body-sm text-cream/80">Thé vert infusé à froid, agrumes frais et perles.</p>
+            </article>
+
+            <article class="flex flex-col gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrMT0jcEZ0ccehaprS9FRQIP3qYNjkCMOfdvZiPU2pGz1AZZFfaM0Tw7GxU06LufZPOJG-3z78UhFUL2UXMgliNFG4Xdu7AZ5JIryyGipP_JOqf2NpdOdAsDMnfXWoSGtvSfrBR7pfe2R08UYsU3_sOKDwwskDFrhXVuPAFTSMNcmM6lqDXa1aVq7BO3ZM4jPTmndsIcT_Q7-Lv7lhrSIRg5mLH15ooiqCdSwBhRV_2zDd_RfJDN7cjf4" alt="Caramel Latte Boba" class="w-full h-80 object-cover rounded-b-full border-2 border-lavender" data-stitch-original-src="9274ff86ee6b416f===../../uploads/unnamed-13-ea3868.jpg">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-headline text-headline-sm text-cream">Caramel Latte Boba</h3>
+                <span dir="rtl" class="font-arabic text-body-md text-lavender">و صافي</span>
+              </div>
+              <p class="font-body text-body-sm text-cream/80">Onctuosité lactée, caramel ambré et tapioca fondant.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (Shell Parity) -->
+    <footer class="bg-navy text-cream border-t-2 border-cream/20 pt-section pb-gutter-xl">
+      <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-2xl">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-lg border-b-2 border-cream/20 pb-gutter-xl">
+          <div class="flex items-center gap-5">
+            <span class="font-headline text-display-xl text-cream tracking-tight">BODA</span>
+            <span dir="rtl" class="font-arabic text-display-lg text-turquoise">بوظة</span>
+          </div>
+          <span dir="rtl" class="rounded-full bg-mango text-on-mango border-2 border-cream px-6 py-2.5 font-arabic text-arabic-display">
+            BODA و صافي.
+          </span>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl">
+          <div class="col-span-12 md:col-span-4 flex flex-col gap-3">
+            <span class="font-body text-label-md text-turquoise uppercase">Adresse</span>
+            <p class="font-body text-body-md text-cream">29 Avenue de l&#39;Istiqlal<br>Essaouira 44000, Morocco</p>
+          </div>
+          <div class="col-span-12 md:col-span-4 flex flex-col gap-3">
+            <span class="font-body text-label-md text-pink uppercase">Navigation</span>
+            <div class="flex flex-wrap gap-x-6 gap-y-2">
+              <a href="../boda-home/BodaHomeDesktop.html" class="font-body text-body-md text-cream hover:text-turquoise">Accueil</a>
+              <a href="#soft-serve" class="font-body text-body-md text-cream hover:text-turquoise">Menu</a>
+              <a href="../boda-creation/BodaCreationDesktop.html" class="font-body text-body-md text-cream hover:text-turquoise">Ta Création</a>
+              <a href="../boda-home/BodaHomeDesktop.html#experience" class="font-body text-body-md text-cream hover:text-turquoise">Notre Univers</a>
+              <a href="../boda-home/BodaHomeDesktop.html#visite" class="font-body text-body-md text-cream hover:text-turquoise">Nous Trouver</a>
+            </div>
+          </div>
+          <div class="col-span-12 md:col-span-4 flex flex-col gap-3">
+            <span class="font-body text-label-md text-mango uppercase">Instagram</span>
+            <a href="https://www.instagram.com/boda.essaouira/" target="_blank" rel="noopener noreferrer" class="font-headline text-headline-sm text-cream hover:text-mango">@boda.essaouira</a>
+          </div>
+        </div>
+        <div class="pt-4 flex flex-wrap items-center justify-between gap-4 text-body-sm text-cream/70">
+          <span>© BODA Essaouira — Glaces &amp; Bubble Tea</span>
+          <span>29 Avenue de l&#39;Istiqlal, Essaouira 44000</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    (function () {
+      var navMap = {
+        fr: { dir: 'ltr', items: ['Accueil', 'Menu', 'Ta Création', 'Notre Univers', 'Nous Trouver'] },
+        en: { dir: 'ltr', items: ['Home', 'Menu', 'Create Yours', 'Our World', 'Visit Us'] },
+        ar: { dir: 'rtl', items: ['الرئيسية', 'القائمة', 'اختار(ي) بوظتك', 'عالمنا', 'موقعنا'] }
+      };
+      var btns = document.querySelectorAll('header [role="group"] button');
+      var links = document.querySelectorAll('header nav a');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var l = btn.textContent.trim().toLowerCase();
+          var cfg = navMap[l] || navMap.fr;
+          document.documentElement.setAttribute('lang', l);
+          document.documentElement.setAttribute('dir', cfg.dir);
+          btns.forEach(function (b) {
+            var on = b === btn;
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            b.classList.toggle('bg-navy', on); b.classList.toggle('text-cream', on);
+            b.classList.toggle('text-navy', !on);
+          });
+          links.forEach(function (a, i) { if (cfg.items[i]) a.textContent = cfg.items[i]; });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
