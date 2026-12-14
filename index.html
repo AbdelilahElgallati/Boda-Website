@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BODA بوظة · Glaces & Bubble Tea · Essaouira</title>
+  <meta name="description" content="BODA, glaces à l'italienne, toppings et bubble tea au cœur de la médina d'Essaouira." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&family=Lalezar&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍦%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- Shared SVG defs -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <pattern id="dia" width="24" height="34" patternUnits="userSpaceOnUse">
+        <rect width="24" height="34" fill="#F6D3E6" />
+        <path d="M12 0L24 17L12 34L0 17Z" fill="#C9B6EC" />
+      </pattern>
+      <pattern id="dia2" width="48" height="34" patternUnits="userSpaceOnUse">
+        <rect width="48" height="34" fill="#F6D3E6" />
+        <path d="M12 0L24 17L12 34L0 17Z" fill="#C9B6EC" />
+        <path d="M36 0L48 17L36 34L24 17Z" fill="#B7D0F0" />
+      </pattern>
+    </defs>
+  </svg>
+
+  <header class="nav" id="top">
+    <a href="#top" class="logo" aria-label="BODA, accueil">
+      <svg class="logo-swirl" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M8 26 Q6 20 13 19 L27 19 Q34 20 32 26 Z" fill="#fff" stroke="#3A2B5E" stroke-width="2"/>
+        <path d="M11 19 Q10 13 16 12 L24 12 Q30 13 29 19 Z" fill="#fff" stroke="#3A2B5E" stroke-width="2"/>
+        <path d="M15 12 Q15 7 20 5 Q25 7 25 12 Z" fill="#fff" stroke="#3A2B5E" stroke-width="2"/>
+        <path d="M10 27 L30 27 L26 37 L14 37 Z" fill="url(#dia)" stroke="#3A2B5E" stroke-width="2"/>
+      </svg>
+      <span class="logo-word">BODA</span>
+      <span class="logo-ar" lang="ar" dir="rtl">بوظة</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#menu">La carte</a>
+      <a href="#compose">Compose ta coupe</a>
+      <a href="#avis">Avis</a>
+      <a href="#adresse">Nous trouver</a>
+    </nav>
+    <a class="btn btn-small" href="https://maps.app.goo.gl/qYSVTZFArZ7t7m6VA" target="_blank" rel="noopener">Itinéraire</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Médina d'Essaouira · depuis 2026</p>
+        <h1>
+          Venu pour la plage,<br />
+          resté <span class="nowrap">pour la <span class="ar-word" lang="ar" dir="rtl">بوظة</span>.</span>
+        </h1>
+        <p class="lead">Glaces à l'italienne crémeuses, toppings à volonté et bubble tea maison. Un petit coin lilas et frais au cœur de la médina.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#menu">Voir la carte</a>
+          <a class="btn btn-ghost" href="tel:+212718882724">Appeler</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>4,5★</strong> sur Google</li>
+          <li><strong>Ouvert</strong> jusqu'à 21h</li>
+          <li><strong>À 2 min</strong> de Bab Doukkala</li>
+        </ul>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="sun"></div>
+        <!-- gold line doodles -->
+        <svg class="doodle d-gull1" viewBox="0 0 60 20"><path d="M2 14 Q15 2 30 14 Q45 2 58 14"/></svg>
+        <svg class="doodle d-gull2" viewBox="0 0 60 20"><path d="M2 14 Q15 2 30 14 Q45 2 58 14"/></svg>
+        <svg class="doodle d-cone" viewBox="0 0 60 90"><circle cx="30" cy="24" r="18"/><path d="M14 34 L30 86 L46 34"/><path d="M19 48 L38 62 M23 62 L41 46 M27 76 L35 70"/></svg>
+        <svg class="doodle d-tea" viewBox="0 0 60 90"><path d="M10 28 L50 28 L44 86 L16 86 Z"/><path d="M8 28 L52 28"/><path d="M34 28 L42 4"/><circle cx="22" cy="76" r="3"/><circle cx="32" cy="78" r="3"/><circle cx="38" cy="72" r="3"/><circle cx="27" cy="70" r="3"/></svg>
+        <svg class="doodle d-star" viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z"/></svg>
+
+        <svg class="hero-cup" viewBox="0 0 240 300">
+          <ellipse cx="120" cy="288" rx="78" ry="8" fill="#3A2B5E" opacity=".12"/>
+          <!-- cup -->
+          <path d="M46 160 L194 160 L174 270 Q172 280 162 280 L78 280 Q68 280 66 270 Z" fill="url(#dia2)" stroke="#3A2B5E" stroke-width="3"/>
+          <rect x="40" y="152" width="160" height="16" rx="8" fill="#fff" stroke="#3A2B5E" stroke-width="3"/>
+          <circle cx="120" cy="222" r="26" fill="#fff" stroke="#3A2B5E" stroke-width="2.5"/>
+          <text x="120" y="227" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="14" fill="#3A2B5E">BODA</text>
+          <!-- swirl -->
+          <path d="M44 154 Q38 122 80 118 L160 118 Q202 122 196 154 Z" fill="#FFFDF8" stroke="#3A2B5E" stroke-width="3"/>
+          <path d="M62 120 Q58 88 96 86 L144 86 Q182 88 178 120 Z" fill="#FFFDF8" stroke="#3A2B5E" stroke-width="3"/>
+          <path d="M82 88 Q82 60 108 54 Q116 30 128 50 Q158 58 158 88 Z" fill="#FFFDF8" stroke="#3A2B5E" stroke-width="3"/>
+          <!-- chocolate drip -->
+          <path d="M70 92 Q120 74 170 92 L174 104 Q170 128 164 106 Q158 98 150 108 Q146 136 138 110 Q130 98 120 108 Q114 130 108 108 Q98 98 90 110 Q84 128 78 108 Q72 100 66 104 Z" fill="#6B3F2E" stroke="#3A2B5E" stroke-width="2.5"/>
+          <!-- pearls -->
+          <g fill="#3A2B5E"><circle cx="100" cy="64" r="4"/><circle cx="132" cy="70" r="4"/><circle cx="116" cy="78" r="3.5"/><circle cx="142" cy="82" r="3"/><circle cx="92" cy="84" r="3.5"/></g>
+          <g fill="#F6D3E6" stroke="#3A2B5E" stroke-width="1.5"><circle cx="124" cy="62" r="4"/><circle cx="106" cy="76" r="3.5"/><circle cx="150" cy="74" r="3.5"/></g>
+          <path d="M92 142 Q86 132 96 128" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>
+        </svg>
+      </div>
+    </section>
+
+    <div class="diamond-band" aria-hidden="true"></div>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Glace à l'italienne</span><i>✦</i><span>Bubble tea</span><i>✦</i><span>Toppings à volonté</span><i>✦</i><span>Médina d'Essaouira</span><i>✦</i><span lang="ar">و صافي</span><i>✦</i>
+        <span>Glace à l'italienne</span><i>✦</i><span>Bubble tea</span><i>✦</i><span>Toppings à volonté</span><i>✦</i><span>Médina d'Essaouira</span><i>✦</i><span lang="ar">و صافي</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- MENU -->
+    <section class="section" id="menu">
+      <div class="section-head reveal">
+        <p class="eyebrow">La carte</p>
+        <h2>Froid, crémeux, <em>et c'est tout</em>.</h2>
+        <p class="muted">Une carte courte, faite pour se régaler entre deux ruelles.</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="glaces">Glaces</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="toppings">Toppings & sauces</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="tea">Bubble tea</button>
+      </div>
+
+      <div class="menu-panel active" data-panel="glaces">
+        <article class="item"><div><h3>La Boda</h3><p>Notre glace à l'italienne vanille, en coupe ou en cornet. La signature.</p></div><span class="price">20 DH</span></article>
+        <article class="item"><div><h3>Pistache Crispy</h3><p>Glace vanille, sauce pistache croquante, éclats de pistache.</p></div><span class="price">38 DH</span><span class="tag">Coup de cœur</span></article>
+        <article class="item"><div><h3>Choco Fondant</h3><p>Chocolat noir coulant, perles croustillantes, chantilly.</p></div><span class="price">35 DH</span></article>
+        <article class="item"><div><h3>Amlou & Miel</h3><p>Amandes, argan et miel d'Essaouira. Le goût d'ici.</p></div><span class="price">38 DH</span><span class="tag tag-blue">Spécial Mogador</span></article>
+        <article class="item"><div><h3>Fleur d'oranger</h3><p>Vanille parfumée à la fleur d'oranger, amandes grillées.</p></div><span class="price">32 DH</span></article>
+        <article class="item"><div><h3>Fruits rouges</h3><p>Coulis maison fraise-framboise, fruits frais.</p></div><span class="price">32 DH</span></article>
+      </div>
+
+      <div class="menu-panel" data-panel="toppings" hidden>
+        <article class="item"><div><h3>Sauces</h3><p>Chocolat · Caramel beurre salé · Pistache crispy · Fraise</p></div><span class="price">+5 DH</span></article>
+        <article class="item"><div><h3>Croquants</h3><p>Oreo · Perles choco · Amandes grillées · Chebakia émiettée</p></div><span class="price">+5 DH</span></article>
+        <article class="item"><div><h3>Fruités</h3><p>Fruits rouges · Mangue · Banane · Fraises fraîches</p></div><span class="price">+5 DH</span></article>
+        <article class="item"><div><h3>Gourmands</h3><p>Kinder · Lotus · Brownie · Chantilly maison</p></div><span class="price">+7 DH</span></article>
+      </div>
+
+      <div class="menu-panel" data-panel="tea" hidden>
+        <article class="item"><div><h3>Classic Milk Tea</h3><p>Thé noir, lait, perles de tapioca au sucre brun.</p></div><span class="price">30 DH</span></article>
+        <article class="item"><div><h3>Taro</h3><p>Lilas comme nos murs, doux et vanillé.</p></div><span class="price">35 DH</span><span class="tag">Instagrammable</span></article>
+        <article class="item"><div><h3>Mangue Passion</h3><p>Thé vert glacé, mangue, perles qui éclatent.</p></div><span class="price">32 DH</span></article>
+        <article class="item"><div><h3>Fraise Litchi</h3><p>Fruité, pétillant, très rose.</p></div><span class="price">32 DH</span></article>
+        <article class="item"><div><h3>Menthe Glacée</h3><p>Le thé à la menthe, version bubble. Frais et sucré.</p></div><span class="price">28 DH</span><span class="tag tag-blue">Spécial Mogador</span></article>
+        <article class="item"><div><h3>Matcha Latte</h3><p>Matcha, lait, tapioca. Doux et vert.</p></div><span class="price">38 DH</span></article>
+      </div>
+    </section>
+
+    <!-- BUILDER -->
+    <section class="section builder-wrap" id="compose">
+      <div class="builder">
+        <div class="builder-art">
+          <svg id="cupSvg" viewBox="0 0 240 300" aria-label="Aperçu de ta coupe">
+            <ellipse cx="120" cy="288" rx="78" ry="8" fill="#3A2B5E" opacity=".12"/>
+            <path d="M46 160 L194 160 L174 270 Q172 280 162 280 L78 280 Q68 280 66 270 Z" fill="url(#dia2)" stroke="#3A2B5E" stroke-width="3"/>
+            <rect x="40" y="152" width="160" height="16" rx="8" fill="#fff" stroke="#3A2B5E" stroke-width="3"/>
+            <circle cx="120" cy="222" r="26" fill="#fff" stroke="#3A2B5E" stroke-width="2.5"/>
+            <text x="120" y="227" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="14" fill="#3A2B5E">BODA</text>
+            <g id="swirl" class="swirl">
+              <path d="M44 154 Q38 122 80 118 L160 118 Q202 122 196 154 Z" stroke="#3A2B5E" stroke-width="3"/>
+              <path d="M62 120 Q58 88 96 86 L144 86 Q182 88 178 120 Z" stroke="#3A2B5E" stroke-width="3"/>
+              <path d="M82 88 Q82 60 108 54 Q116 30 128 50 Q158 58 158 88 Z" stroke="#3A2B5E" stroke-width="3"/>
+            </g>
+            <path id="sauce" class="sauce" d="M70 92 Q120 74 170 92 L174 104 Q170 128 164 106 Q158 98 150 108 Q146 136 138 110 Q130 98 120 108 Q114 130 108 108 Q98 98 90 110 Q84 128 78 108 Q72 100 66 104 Z" stroke="#3A2B5E" stroke-width="2.5"/>
+            <g id="toppingsLayer"></g>
+            <path d="M92 142 Q86 132 96 128" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+          </svg>
+        </div>
+
+        <div class="builder-controls">
+          <p class="eyebrow">Compose ta coupe</p>
+          <h2>À toi de jouer.</h2>
+
+          <fieldset>
+            <legend>1. La glace</legend>
+            <div class="chips" data-group="base">
+              <button class="chip active" data-value="Vanille" data-color="#FFFDF8">Vanille</button>
+              <button class="chip" data-value="Chocolat" data-color="#8A5A44">Chocolat</button>
+              <button class="chip" data-value="Pistache" data-color="#CFE3A8">Pistache</button>
+              <button class="chip" data-value="Fraise" data-color="#F7C1D4">Fraise</button>
+              <button class="chip" data-value="Taro" data-color="#C9B6EC">Taro</button>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. La sauce</legend>
+            <div class="chips" data-group="sauce">
+              <button class="chip active" data-value="Sans sauce" data-color="none">Sans</button>
+              <button class="chip" data-value="Chocolat" data-color="#5A3326">Chocolat</button>
+              <button class="chip" data-value="Caramel" data-color="#D99A4E">Caramel</button>
+              <button class="chip" data-value="Pistache crispy" data-color="#9DBB5C">Pistache crispy</button>
+              <button class="chip" data-value="Fraise" data-color="#D9456B">Fraise</button>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. Les toppings <small>(3 max)</small></legend>
+            <div class="chips" data-group="toppings" data-multi="3">
+              <button class="chip" data-value="Oreo" data-color="#2B2230">Oreo</button>
+              <button class="chip" data-value="Perles choco" data-color="#6B3F2E">Perles choco</button>
+              <button class="chip" data-value="Pistache" data-color="#7FA845">Pistache</button>
+              <button class="chip" data-value="Fruits rouges" data-color="#D9455F">Fruits rouges</button>
+              <button class="chip" data-value="Amandes" data-color="#E8CFA2">Amandes</button>
+              <button class="chip" data-value="Chebakia" data-color="#C8873A">Chebakia</button>
+            </div>
+          </fieldset>
+
+          <div class="summary">
+            <p id="summaryText">Vanille, sans sauce.</p>
+            <p class="total"><span id="total">20</span> DH</p>
+          </div>
+          <button class="btn" id="wantIt">Je la veux !</button>
+          <p class="toast" id="toast" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="avis">
+      <div class="section-head reveal">
+        <p class="eyebrow">Ils sont restés</p>
+        <h2>4,5★ et beaucoup de sourires.</h2>
+      </div>
+      <div class="reviews">
+        <blockquote class="review reveal"><p>« Enfin un endroit dans la médina où s'asseoir en famille avec une bonne glace. »</p><cite>Avis Google</cite></blockquote>
+        <blockquote class="review reveal r-tilt"><p>« Une glace de qualité, pas trop sucrée, et un bubble tea tapioca excellent. »</p><cite>Avis Google</cite></blockquote>
+        <blockquote class="review reveal"><p>« Je suis revenu juste pour l'accueil. Tellement de gentillesse ! »</p><cite>Avis Google</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="section" id="adresse">
+      <div class="visit reveal">
+        <div class="visit-info">
+          <p class="eyebrow">Nous trouver</p>
+          <h2>Entre Bab Doukkala et la mer.</h2>
+          <dl>
+            <div><dt>Adresse</dt><dd>29 Av. de l'Istiqlal<br />Médina, Essaouira 44000</dd></div>
+            <div><dt>Horaires</dt><dd>Tous les jours · 11h – 21h</dd></div>
+            <div><dt>Téléphone</dt><dd><a href="tel:+212718882724">+212 7 18 88 27 24</a></dd></div>
+          </dl>
+          <div class="hero-cta">
+            <a class="btn" href="https://maps.app.goo.gl/qYSVTZFArZ7t7m6VA" target="_blank" rel="noopener">Itinéraire</a>
+            <a class="btn btn-ghost" href="https://wa.me/212718882724" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+        <div class="map">
+          <iframe title="Carte BODA Essaouira" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=31.5141169,-9.768534&z=17&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="diamond-band" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <a href="#top" class="logo logo-big">
+        <span class="logo-word">BODA</span>
+        <span class="logo-ar" lang="ar" dir="rtl">بوظة</span>
+      </a>
+      <p class="footer-tag"><span lang="ar" dir="rtl">و صافي</span> · Glaces & bubble tea · Essaouira</p>
+      <p class="footer-links"><a href="https://www.instagram.com/boda.essaouira/" target="_blank" rel="noopener" aria-label="Instagram BODA Essaouira">Instagram</a> · <a href="https://wa.me/212718882724">WhatsApp</a> · <a href="#menu">La carte</a></p>
+      <p class="tiny">© <span id="year"></span> BODA Essaouira</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

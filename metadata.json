@@ -1,6 +1,0 @@
-{
-  "name": "BODA — بوظة | Glaces & Bubble Tea à Essaouira",
-  "description": "Glaces soft serve artisanales, toppings gourmands, créations sur mesure et bubble tea au cœur d'Essaouira, 29 Avenue de l'Istiqlal.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

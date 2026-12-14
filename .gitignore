@@ -1,12 +1,9 @@
+# Local artifacts
 node_modules/
 .next/
-coverage/
-.DS_Store
-*.log
+.vercel/
 .env*
 !.env.example
-
-.vercel
-.env*
-
-.vercel/
+.DS_Store
+*.log
+*.zip
